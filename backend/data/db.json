@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "_id": "td466xd5y",
+      "id": "dyt0vb79v",
+      "xp": 0,
+      "level": 1,
+      "streak": 1,
+      "lastActive": "2026-07-12T06:44:47.015Z",
+      "badges": [
+        {
+          "id": "badge-cert-javascript",
+          "name": "JAVASCRIPT Certified",
+          "icon": "🏆",
+          "date": "2026-07-12T06:45:37.375Z"
+        }
+      ],
+      "certificates": [
+        {
+          "id": "CERT-IR0R51",
+          "language": "JAVASCRIPT",
+          "date": "2026-07-12",
+          "verifyCode": "MO578JDF"
+        }
+      ],
+      "roadmaps": [],
+      "role": "admin",
+      "name": "thamizh",
+      "email": "tamilselvanselvan092@gmail.com",
+      "passwordHash": "$2a$10$Sf/Dgak9IOl2lZ89Kzex5e5kxLd7gnOgFSJUzG6VdpKdmWtjhw4Wq"
+    },
+    {
+      "_id": "qocfrxfkb",
+      "id": "g51pwss39",
+      "xp": 0,
+      "level": 1,
+      "streak": 1,
+      "lastActive": "2026-09-29T09:05:24.902Z",
+      "badges": [],
+      "certificates": [],
+      "roadmaps": [],
+      "role": "admin",
+      "name": "thamizh",
+      "email": "thamiz@gmail.com",
+      "passwordHash": "$2a$10$6vHAbEfAiKpDSQhhnY593e.62UqESfL6xP.Bl0jMJ10ukcGm2bkmy"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "html-intro",
+      "language": "html",
+      "category": "frontend",
+      "title": "Introduction to HTML5",
+      "difficulty": "Beginner",
+      "content": "HTML stands for Hyper Text Markup Language. It is the standard markup language for creating Web pages.",
+      "quiz": [
+        {
+          "question": "What does HTML stand for?",
+          "options": [
+            "Hyper Text Markup Language",
+            "Home Tool Markup Language",
+            "Hyperlinks and Text Markup Language",
+            "Hyper Text Makeup Language"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "python-basics",
+      "language": "python",
+      "category": "backend",
+      "title": "Python Variables & Strings",
+      "difficulty": "Beginner",
+      "content": "Python is a high-level, interpreted programming language. Variables in Python are created when you assign a value to it.",
+      "quiz": [
+        {
+          "question": "Which of the following is a valid variable name in Python?",
+          "options": [
+            "2variable",
+            "var-name",
+            "var_name",
+            "var name"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "id": "js-two-sum",
+      "language": "javascript",
+      "title": "Two Sum Challenge",
+      "difficulty": "Easy",
+      "description": "Write a function sum(a, b) that returns the sum of two numbers.",
+      "starterCode": "function sum(a, b) {\n  // Write your code here\n  return 0;\n}",
+      "testCases": [
+        {
+          "input": "sum(1, 2)",
+          "expected": "3"
+        },
+        {
+          "input": "sum(-5, 5)",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "id": "py-factorial",
+      "language": "python",
+      "title": "Factorial Calculator",
+      "difficulty": "Medium",
+      "description": "Write a function factorial(n) that returns the factorial of an integer n.",
+      "starterCode": "def factorial(n):\n    # Write your code here\n    pass",
+      "testCases": [
+        {
+          "input": "factorial(5)",
+          "expected": "120"
+        },
+        {
+          "input": "factorial(0)",
+          "expected": "1"
+        }
+      ]
+    }
+  ],
+  "submissions": [],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Welcome to CodeVerse AI!",
+      "content": "Start your journey with our interactive compiler and state-of-the-art AI Coding Tutor.",
+      "date": "2026-07-12T06:40:09.283Z"
+    }
+  ]
+}
